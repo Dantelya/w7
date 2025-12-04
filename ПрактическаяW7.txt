@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+	setlocale(0, "");
+	string parol = "12345";
+	string user_parol;
+	cout << "Введите пароль: " << endl;
+	cin >> user_parol;
+	while (user_parol != parol) {
+		cout << "Неверный пароль!" << endl;
+		cout << "Введите пароль: " << endl;
+		cin >> user_parol;
+
+	}
+	cout << "Добро пожаловать!" << endl;
+	}
